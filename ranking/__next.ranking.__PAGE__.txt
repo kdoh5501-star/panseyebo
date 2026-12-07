@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/panseyebo/_next/static/chunks/26rg_x2wr4dss.js"
+3:"/panseyebo/_next/static/chunks/0nr70q_lcjuu_.js"
+4:I[33204,["$2","$3"],"Header"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[22016,["$2","$3"],""]
+8:I[33204,["$2","$3"],"Footer"]
+9:I[33204,["$2","$3"],"TabBar"]
+10:"/panseyebo/_next/static/chunks/2b4uwmgl4kh2w.js"
+11:I[7719,["$2","$3","$10"],"Leaders"]
+12:I[97367,["$2","$3"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:I[27201,["$2","$3"],"IconMark"]
+:HL["/panseyebo/_next/static/chunks/2lag-mn4ya6jv.css","style"]
+:HL["https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"wrap","children":[["$","h1",null,{"children":"적중 순위"}],["$","p",null,{"className":"lead","children":"판정이 끝난 예보 가운데 맞힌 비율로 순위를 매깁니다. 판정된 예보가 10건 이상인 예보관만 순위에 오릅니다."}],["$","div",null,{"className":"sec","style":{"marginTop":20},"children":["$","$L11",null,{}]}],["$","p",null,{"className":"note","style":{"marginTop":16},"children":[["$","b",null,{"children":"순위는 명예입니다."}]," 순위에 따른 현금·상품 보상은 없으며, 등급 표시와 배지만 주어집니다."]}]]}],[["$","script","script-0",{"src":"/panseyebo/_next/static/chunks/2b4uwmgl4kh2w.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$b"}}]]
+c:[["children",{"s":"ranking","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/panseyebo/_next/static/chunks/2lag-mn4ya6jv.css","precedence":"next"}],["$","script","script-0",{"src":"/panseyebo/_next/static/chunks/26rg_x2wr4dss.js","async":true}],["$","script","script-1",{"src":"/panseyebo/_next/static/chunks/0nr70q_lcjuu_.js","async":true}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"}]}],["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"className":"wrap","children":["$","div",null,{"className":"panel empty","children":["찾는 화면이 없습니다.",["$","br",null,{}],["$","$L7",null,{"className":"btn small ink","href":"/","children":"첫 화면으로"}]]}]}],[]]}],["$","$L8",null,{}],["$","$L9",null,{}]]}]]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"판세예보 - 정치의 내일을 확률로 읽습니다"}],["$","meta","1",{"name":"description","content":"정치 현안의 내일을 무료 포인트로 예보하고, 얼마나 잘 맞혔는지 겨루는 참여 플랫폼"}],["$","link","2",{"rel":"icon","href":"/panseyebo/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","3",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$b"}},"a":"$@1c","u":"$@1d","b":"fjzjexE1n1fqbcH6AvshP"}
+14:null
+b:300
+1d:true
+b:C
+1c:0
+d:"$undefined"
+a:"$undefined"
+1b:"$undefined"
+15:"$undefined"
