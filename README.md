@@ -2,6 +2,8 @@
 
 정치 현안의 내일을 무료 포인트로 예보하고 적중률을 겨루는 참여 플랫폼 시안입니다. (제안용)
 
+데모: https://kdoh5501-star.github.io/panseyebo/
+
 ![첫 화면](docs/home.png)
 
 ## 무엇이 들어 있나
